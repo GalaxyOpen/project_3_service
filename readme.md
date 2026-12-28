@@ -1,11 +1,19 @@
 # SNS 사진 분석 댓글 및 피드백 프로젝트
 
+> AI 교육 과정의 팀 프로젝트 기록입니다. 현재 운영 중인 서비스는 아니며, 모델과 학습 데이터가 준비되어야 전체 실행이 가능합니다.
+
 ### 🍿[메인 페이지 링크](https://github.com/crazy2894/project_3_git)🍿
 
 ### 도커 빌드
 ```
 docker compose up --build
 ```
+
+- 프론트엔드: `http://localhost:8561`
+- 백엔드: `http://localhost:1234`
+- Compose 실행 시 프론트엔드는 `BACKEND_URL=http://backend:1234`를 사용합니다. 직접 실행 시 기본값은 `http://127.0.0.1:1234`이며 환경변수로 변경 가능합니다.
+- Docker 파일 이름은 두 서비스 모두 `DockerFile`(대소문자 구분)로 명시합니다.
+
 
 ## 프론트 백엔드 파일 구조
 ```
